@@ -26,9 +26,9 @@ Russian-language OCR benchmark: [ru-ocr-benchmark-hard](https://huggingface.co/d
 * [**PP-OCRv6 Tiny Cyrillic**](https://huggingface.co/metrika-labs/PP-OCRv6_tiny_rec_cyrillic)
 
 ## Details
-PP-OCRv6 is a family of fast, lightweight text recognition models from PaddlePaddle. The models were trained by Metrika Labs on 7.5 million varied examples of printed and handwritten text from real document scans and synthetic images.
+PP-OCRv6 is a family of fast, lightweight text recognition models from PaddlePaddle. The models were trained by Metrika Labs on 27 million varied examples of printed and handwritten text from real document scans and synthetic images.
 
-80% of the examples are in Russian. The other 20% are in Kazakh, Belarusian, Uzbek, Tajik, Ukrainian, Bulgarian, Serbian, Macedonian, Tatar, Kyrgyz, Mongolian, Bashkir, Ossetian, Chuvash, Chechen, Yakut, Avar, and other languages that use Cyrillic.
+Supported languages include Russian, Kazakh, Belarusian, Uzbek, Tajik, Ukrainian, Bulgarian, Serbian, Macedonian, Tatar, Kyrgyz, Mongolian, Bashkir, Ossetian, Chuvash, Chechen, Yakut, Avar, and other languages that use Cyrillic.
 
 The models work with PaddleOCR and are also available in ONNX format for fast CPU inference with RapidOCR.
 
@@ -36,8 +36,8 @@ The current version supports handwritten text only in Russian. It reads clear ha
 
 
 <img src="https://raw.githubusercontent.com/metrika-labs/PP-OCRv6_rec_cyrillic/master/media/sample1.png" alt="Пример 1" width="50%"/><br>
-PP-OCRv6 Medium: Мир меняется быстро (score: 0.9882)<br>
-PP-OCRv6 Tiny: Пир меняется быстро (score: 0.8412)<br>
+PP-OCRv6 Medium: Мир меняется быстро (score: 0.9989)<br>
+PP-OCRv6 Tiny: Мар меняется быстро (score: 0.8984)<br>
 
 ## Links
 
